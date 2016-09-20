@@ -1,7 +1,5 @@
 # Managing the software defect process.![](https://cerebrohq.com/wp-content/uploads/2010/12/bug_no_2001.png)
 
-
-
 >Defect tracing is takes one of the most important job in application lifecycle management.
 However. it's not uncommon for a defect tracking tool to be utilized by software development.
 
